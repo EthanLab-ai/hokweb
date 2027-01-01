@@ -100,8 +100,12 @@ export default function HeroDetailPage({ params }: { params: { slug: string } })
                     <span className="font-medium text-slate-100">{s.name}</span>
                     {s.passive && <span className="ui-chip">被動</span>}
                     {s.ult && <span className="ui-chip">大招</span>}
-                    {s.cd != null && <span className="text-xs text-slate-500">冷卻 {s.cd}s</span>}
-                    {s.cost != null && <span className="text-xs text-slate-500">消耗 {s.cost}</span>}
+                    {s.cd != null && s.cd > 0 && (
+                      <span className="text-xs text-slate-500">冷卻 {s.cd}s</span>
+                    )}
+                    {s.cost != null && s.cost > 0 && (
+                      <span className="text-xs text-slate-500">消耗 {s.cost}</span>
+                    )}
                   </div>
                   <p className="mt-1 text-xs leading-relaxed text-slate-400">{s.desc}</p>
                   {s.tags.length ? (
