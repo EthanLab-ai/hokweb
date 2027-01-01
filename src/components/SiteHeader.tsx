@@ -18,7 +18,7 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-30 border-b border-ink-800/80 bg-ink-950/85 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-content items-center gap-6 px-4">
         <Link href="/" className="font-display text-lg tracking-wide text-gold-400">
-          HOK <span className="text-slate-200">Insight</span>
+          hok<span className="text-slate-200">guide</span>
         </Link>
         <nav className="flex items-center gap-1 text-sm">
           {NAV.map((item) => {

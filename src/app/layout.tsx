@@ -4,8 +4,8 @@ import SiteHeader from "@/components/SiteHeader";
 
 export const metadata: Metadata = {
   title: {
-    default: "HOK Insight · 王者榮耀國際服資料庫",
-    template: "%s · HOK Insight",
+    default: "hokguide · 王者榮耀國際服資料庫",
+    template: "%s · hokguide",
   },
   description:
     "王者榮耀國際服（Honor of Kings）英雄、銘文、裝備與每日勝率統計資料庫，資料同步自官方營地與社群統計。",
