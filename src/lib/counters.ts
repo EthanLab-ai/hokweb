@@ -18,12 +18,3 @@ export type CounterRelation = {
 /** Slug lists used for manual overrides (matches counter-overrides.json). */
 export type CounterLists = { counters: string[]; counteredBy: string[] };
 
-const TIER_RANK: Record<string, number> = { "S+": 0, S: 1, A: 2, B: 3, C: 4, D: 5 };
-
-export function sortRefs(refs: CounterRef[]): CounterRef[] {
-  return [...refs].sort(
-    (a, b) =>
-      (TIER_RANK[a.tier ?? ""] ?? 9) - (TIER_RANK[b.tier ?? ""] ?? 9) ||
-      a.name.localeCompare(b.name, "zh-Hant"),
-  );
-}
