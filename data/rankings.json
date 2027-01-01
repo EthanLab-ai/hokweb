@@ -1,0 +1,1469 @@
+{
+  "updatedAt": "2027-01-01T06:58:42.619Z",
+  "lanes": {
+    "0": [
+      {
+        "heroId": 126,
+        "winRate": 54,
+        "pickRate": 2,
+        "banRate": 1
+      },
+      {
+        "heroId": 507,
+        "winRate": 51,
+        "pickRate": 2,
+        "banRate": 2
+      },
+      {
+        "heroId": 121,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 510,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 537,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 558,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 123,
+        "winRate": 48,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 172,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 193,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 135,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 105,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 166,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 503,
+        "winRate": 48,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 536,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 631,
+        "winRate": 52,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 128,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 140,
+        "winRate": 47,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 581,
+        "winRate": 49,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 125,
+        "winRate": 47,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 556,
+        "winRate": 52,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 154,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 514,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 180,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 120,
+        "winRate": 52,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 178,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 139,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 117,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 149,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 564,
+        "winRate": 47,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 134,
+        "winRate": 52,
+        "pickRate": 0,
+        "banRate": 0
+      }
+    ],
+    "1": [
+      {
+        "heroId": 109,
+        "winRate": 50,
+        "pickRate": 2,
+        "banRate": 2
+      },
+      {
+        "heroId": 142,
+        "winRate": 50,
+        "pickRate": 3,
+        "banRate": 1
+      },
+      {
+        "heroId": 156,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 4
+      },
+      {
+        "heroId": 312,
+        "winRate": 44,
+        "pickRate": 2,
+        "banRate": 1
+      },
+      {
+        "heroId": 504,
+        "winRate": 48,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 521,
+        "winRate": 48,
+        "pickRate": 1,
+        "banRate": 2
+      },
+      {
+        "heroId": 108,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 190,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 106,
+        "winRate": 48,
+        "pickRate": 2,
+        "banRate": 0
+      },
+      {
+        "heroId": 152,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 119,
+        "winRate": 53,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 179,
+        "winRate": 54,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 127,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 523,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 141,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 157,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 563,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 110,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 176,
+        "winRate": 53,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 148,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 197,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 138,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 182,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 124,
+        "winRate": 52,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 115,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 513,
+        "winRate": 48,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 582,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 635,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      }
+    ],
+    "2": [
+      {
+        "heroId": 169,
+        "winRate": 50,
+        "pickRate": 3,
+        "banRate": 0
+      },
+      {
+        "heroId": 519,
+        "winRate": 49,
+        "pickRate": 2,
+        "banRate": 2
+      },
+      {
+        "heroId": 155,
+        "winRate": 53,
+        "pickRate": 2,
+        "banRate": 0
+      },
+      {
+        "heroId": 111,
+        "winRate": 50,
+        "pickRate": 2,
+        "banRate": 0
+      },
+      {
+        "heroId": 132,
+        "winRate": 50,
+        "pickRate": 2,
+        "banRate": 0
+      },
+      {
+        "heroId": 112,
+        "winRate": 48,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 508,
+        "winRate": 53,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 174,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 196,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 199,
+        "winRate": 47,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 173,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 547,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 177,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 545,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 133,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 584,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 192,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 524,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      }
+    ],
+    "3": [
+      {
+        "heroId": 517,
+        "winRate": 48,
+        "pickRate": 1,
+        "banRate": 3
+      },
+      {
+        "heroId": 646,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 2
+      },
+      {
+        "heroId": 167,
+        "winRate": 48,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 528,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 542,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 116,
+        "winRate": 53,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 153,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 129,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 130,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 195,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 137,
+        "winRate": 53,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 107,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 131,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 522,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 162,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 146,
+        "winRate": 46,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 533,
+        "winRate": 53,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 163,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 538,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 583,
+        "winRate": 52,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 502,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 150,
+        "winRate": 49,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 531,
+        "winRate": 45,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 170,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 198,
+        "winRate": 54,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 506,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 183,
+        "winRate": 52,
+        "pickRate": 0,
+        "banRate": 0
+      }
+    ],
+    "4": [
+      {
+        "heroId": 187,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 3
+      },
+      {
+        "heroId": 159,
+        "winRate": 48,
+        "pickRate": 2,
+        "banRate": 1
+      },
+      {
+        "heroId": 184,
+        "winRate": 52,
+        "pickRate": 1,
+        "banRate": 2
+      },
+      {
+        "heroId": 505,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 2
+      },
+      {
+        "heroId": 577,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 2
+      },
+      {
+        "heroId": 509,
+        "winRate": 49,
+        "pickRate": 0,
+        "banRate": 3
+      },
+      {
+        "heroId": 191,
+        "winRate": 51,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 113,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 175,
+        "winRate": 49,
+        "pickRate": 1,
+        "banRate": 1
+      },
+      {
+        "heroId": 171,
+        "winRate": 53,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 114,
+        "winRate": 50,
+        "pickRate": 1,
+        "banRate": 0
+      },
+      {
+        "heroId": 534,
+        "winRate": 54,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 189,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 501,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 585,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 118,
+        "winRate": 51,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 640,
+        "winRate": 50,
+        "pickRate": 0,
+        "banRate": 0
+      },
+      {
+        "heroId": 168,
+        "winRate": 55,
+        "pickRate": 0,
+        "banRate": 0
+      }
+    ]
+  },
+  "all": [
+    {
+      "heroId": 109,
+      "winRate": 50,
+      "pickRate": 2,
+      "banRate": 2
+    },
+    {
+      "heroId": 142,
+      "winRate": 50,
+      "pickRate": 3,
+      "banRate": 1
+    },
+    {
+      "heroId": 156,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 4
+    },
+    {
+      "heroId": 517,
+      "winRate": 48,
+      "pickRate": 1,
+      "banRate": 3
+    },
+    {
+      "heroId": 169,
+      "winRate": 50,
+      "pickRate": 3,
+      "banRate": 0
+    },
+    {
+      "heroId": 126,
+      "winRate": 54,
+      "pickRate": 2,
+      "banRate": 1
+    },
+    {
+      "heroId": 519,
+      "winRate": 49,
+      "pickRate": 2,
+      "banRate": 2
+    },
+    {
+      "heroId": 187,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 3
+    },
+    {
+      "heroId": 507,
+      "winRate": 51,
+      "pickRate": 2,
+      "banRate": 2
+    },
+    {
+      "heroId": 312,
+      "winRate": 44,
+      "pickRate": 2,
+      "banRate": 1
+    },
+    {
+      "heroId": 159,
+      "winRate": 48,
+      "pickRate": 2,
+      "banRate": 1
+    },
+    {
+      "heroId": 155,
+      "winRate": 53,
+      "pickRate": 2,
+      "banRate": 0
+    },
+    {
+      "heroId": 646,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 2
+    },
+    {
+      "heroId": 504,
+      "winRate": 48,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 184,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 2
+    },
+    {
+      "heroId": 505,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 2
+    },
+    {
+      "heroId": 577,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 2
+    },
+    {
+      "heroId": 111,
+      "winRate": 50,
+      "pickRate": 2,
+      "banRate": 0
+    },
+    {
+      "heroId": 132,
+      "winRate": 50,
+      "pickRate": 2,
+      "banRate": 0
+    },
+    {
+      "heroId": 167,
+      "winRate": 48,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 521,
+      "winRate": 48,
+      "pickRate": 1,
+      "banRate": 2
+    },
+    {
+      "heroId": 528,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 509,
+      "winRate": 49,
+      "pickRate": 0,
+      "banRate": 3
+    },
+    {
+      "heroId": 108,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 190,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 106,
+      "winRate": 48,
+      "pickRate": 2,
+      "banRate": 0
+    },
+    {
+      "heroId": 152,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 121,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 510,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 112,
+      "winRate": 48,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 191,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 508,
+      "winRate": 53,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 174,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 537,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 119,
+      "winRate": 53,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 542,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 116,
+      "winRate": 53,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 179,
+      "winRate": 54,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 113,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 153,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 558,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 175,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 1
+    },
+    {
+      "heroId": 123,
+      "winRate": 48,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 196,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 172,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 193,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 135,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 199,
+      "winRate": 47,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 171,
+      "winRate": 53,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 105,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 173,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 129,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 547,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 127,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 130,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 166,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 177,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 545,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 114,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 523,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 141,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 503,
+      "winRate": 48,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 133,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 157,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 195,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 563,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 536,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 584,
+      "winRate": 49,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 137,
+      "winRate": 53,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 110,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 107,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 176,
+      "winRate": 53,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 131,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 631,
+      "winRate": 52,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 522,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 162,
+      "winRate": 51,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 148,
+      "winRate": 50,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 197,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 128,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 140,
+      "winRate": 47,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 146,
+      "winRate": 46,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 138,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 533,
+      "winRate": 53,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 163,
+      "winRate": 52,
+      "pickRate": 1,
+      "banRate": 0
+    },
+    {
+      "heroId": 538,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 581,
+      "winRate": 49,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 583,
+      "winRate": 52,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 502,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 150,
+      "winRate": 49,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 125,
+      "winRate": 47,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 556,
+      "winRate": 52,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 182,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 531,
+      "winRate": 45,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 534,
+      "winRate": 54,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 154,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 514,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 180,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 124,
+      "winRate": 52,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 115,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 192,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 170,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 189,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 501,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 120,
+      "winRate": 52,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 585,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 513,
+      "winRate": 48,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 178,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 139,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 118,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 117,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 640,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 168,
+      "winRate": 55,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 149,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 582,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 524,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 635,
+      "winRate": 50,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 564,
+      "winRate": 47,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 134,
+      "winRate": 52,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 198,
+      "winRate": 54,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 506,
+      "winRate": 51,
+      "pickRate": 0,
+      "banRate": 0
+    },
+    {
+      "heroId": 183,
+      "winRate": 52,
+      "pickRate": 0,
+      "banRate": 0
+    }
+  ]
+}

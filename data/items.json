@@ -1,0 +1,965 @@
+[
+  {
+    "id": 1321,
+    "name": "力量腰帶",
+    "image": "https://hokstats.gg/items/1321.png",
+    "category": "defense",
+    "effect": "+900最大生命",
+    "price": 850,
+    "tier": 2
+  },
+  {
+    "id": 1112,
+    "name": "匕首",
+    "image": "https://hokstats.gg/items/1112.png",
+    "category": "attack",
+    "effect": "+10%攻擊速度",
+    "price": 300,
+    "tier": 1
+  },
+  {
+    "id": 1221,
+    "name": "大棒",
+    "image": "https://hokstats.gg/items/1221.png",
+    "category": "magic",
+    "effect": "+120法術攻擊",
+    "price": 820,
+    "tier": 2
+  },
+  {
+    "id": 1334,
+    "name": "不死鳥之眼",
+    "image": "https://hokstats.gg/items/1334.png",
+    "category": "defense",
+    "effect": "+90物理防禦 +180法術防禦 +1350最大生命",
+    "price": 2020,
+    "tier": 3
+  },
+  {
+    "id": 1157,
+    "name": "不動·天穹",
+    "image": "https://hokstats.gg/items/1157.png",
+    "category": "attack",
+    "effect": "+80物理攻擊 +10%冷卻縮減 +150物理防禦",
+    "price": 3280,
+    "tier": 3
+  },
+  {
+    "id": 1333,
+    "name": "不祥徵兆",
+    "image": "https://hokstats.gg/items/1333.png",
+    "category": "defense",
+    "effect": "+300物理防禦 +1200最大生命",
+    "price": 2020,
+    "tier": 3
+  },
+  {
+    "id": 1155,
+    "name": "仁者破曉",
+    "image": "https://hokstats.gg/items/1155.png",
+    "category": "attack",
+    "effect": "+75物理攻擊 +30%攻擊速度 +15%暴擊率",
+    "price": 2570,
+    "tier": 3
+  },
+  {
+    "id": 1218,
+    "name": "元流結晶",
+    "image": "https://hokstats.gg/items/1218.png",
+    "category": "magic",
+    "effect": "+5%冷卻縮減",
+    "price": 300,
+    "tier": 1
+  },
+  {
+    "id": 1327,
+    "name": "反傷刺甲",
+    "image": "https://hokstats.gg/items/1327.png",
+    "category": "defense",
+    "effect": "+45物理攻擊 +300物理防禦 +700最大生命",
+    "price": 2020,
+    "tier": 2
+  },
+  {
+    "id": 1122,
+    "name": "日冕",
+    "image": "https://hokstats.gg/items/1122.png",
+    "category": "attack",
+    "effect": "+35物理攻擊 +450最大生命",
+    "price": 760,
+    "tier": 2
+  },
+  {
+    "id": 1727,
+    "name": "日暮之流",
+    "image": "https://hokstats.gg/items/1727.png",
+    "category": "magic",
+    "effect": "+160法術攻擊 +500最大生命 +10%冷卻縮減",
+    "price": 2040,
+    "tier": 2
+  },
+  {
+    "id": 1532,
+    "name": "巨人之握",
+    "image": "https://hokstats.gg/items/1532.png",
+    "category": "jungle",
+    "effect": "+1200最大生命 +5%冷卻縮減 +5%移速",
+    "price": 2160,
+    "tier": 3
+  },
+  {
+    "id": 1312,
+    "name": "布甲",
+    "image": "https://hokstats.gg/items/1312.png",
+    "category": "defense",
+    "effect": "+100物理防禦",
+    "price": 275,
+    "tier": 1
+  },
+  {
+    "id": 1126,
+    "name": "末世",
+    "image": "https://hokstats.gg/items/1126.png",
+    "category": "attack",
+    "effect": "+500最大生命 +40物理攻擊 +20%攻擊速度 +20%物理吸血",
+    "price": 2100,
+    "tier": 3
+  },
+  {
+    "id": 1347,
+    "name": "永夜守護",
+    "image": "https://hokstats.gg/items/1347.png",
+    "category": "defense",
+    "effect": "+90物理防禦 +180法術防禦 +900最大生命 +7.5%移動速度",
+    "price": 2020,
+    "tier": 3
+  },
+  {
+    "id": 13310,
+    "name": "冰痕之握",
+    "image": "https://hokstats.gg/items/13310.png",
+    "category": "defense",
+    "effect": "+10%冷卻縮減 +300物理防禦 +55物理攻擊",
+    "price": 2060,
+    "tier": 3
+  },
+  {
+    "id": 1341,
+    "name": "冰霜衝擊",
+    "image": "https://hokstats.gg/items/1341.png",
+    "category": "defense",
+    "effect": "+150物理防禦 +950最大生命 +7.5%冷卻縮減",
+    "price": 2030,
+    "tier": 2
+  },
+  {
+    "id": 1127,
+    "name": "名刀·司命",
+    "image": "https://hokstats.gg/items/1127.png",
+    "category": "attack",
+    "effect": "+500最大生命 +75物理攻擊 +15%攻擊速度",
+    "price": 2060,
+    "tier": 2
+  },
+  {
+    "id": 1325,
+    "name": "守護者之鎧",
+    "image": "https://hokstats.gg/items/1325.png",
+    "category": "defense",
+    "effect": "+150物理防禦 +450最大生命",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1353,
+    "name": "旭日初光",
+    "image": "https://hokstats.gg/items/1353.png",
+    "category": "defense",
+    "effect": "+900最大生命 +210物理防禦 +10%冷卻縮減",
+    "price": 2040,
+    "tier": 3
+  },
+  {
+    "id": 1222,
+    "name": "血族之書",
+    "image": "https://hokstats.gg/items/1222.png",
+    "category": "magic",
+    "effect": "+60法術攻擊 +12%法術吸血",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1158,
+    "name": "血魂刃",
+    "image": "https://hokstats.gg/items/1158.png",
+    "category": "attack",
+    "effect": "+35物理攻擊 +12%物理吸血",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1328,
+    "name": "血魔之怒",
+    "image": "https://hokstats.gg/items/1328.png",
+    "category": "defense",
+    "effect": "+75物理攻擊 +900最大生命",
+    "price": 2180,
+    "tier": 2
+  },
+  {
+    "id": 1423,
+    "name": "冷靜之靴",
+    "image": "https://hokstats.gg/items/1423.png",
+    "category": "movement",
+    "effect": "+15%冷卻縮減",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1114,
+    "name": "吸血之鐮",
+    "image": "https://hokstats.gg/items/1114.png",
+    "category": "attack",
+    "effect": "+8%物理吸血",
+    "price": 300,
+    "tier": 1
+  },
+  {
+    "id": 1236,
+    "name": "巫術法杖",
+    "image": "https://hokstats.gg/items/1236.png",
+    "category": "magic",
+    "effect": "+180法術攻擊 +600最大生命 +300最大法力 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1123,
+    "name": "狂暴雙刃",
+    "image": "https://hokstats.gg/items/1123.png",
+    "category": "attack",
+    "effect": "+15%攻擊速度 +7.5%移速",
+    "price": 760,
+    "tier": 2
+  },
+  {
+    "id": 1522,
+    "name": "巡守利斧",
+    "image": "https://hokstats.gg/items/1522.png",
+    "category": "jungle",
+    "effect": "+400最大生命",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1156,
+    "name": "迅疾·日淵",
+    "image": "https://hokstats.gg/items/1156.png",
+    "category": "attack",
+    "effect": "+40物理攻擊 +20%攻擊速度 +15%暴擊率 +7.5%移速",
+    "price": 3320,
+    "tier": 3
+  },
+  {
+    "id": 11210,
+    "name": "制裁之刃",
+    "image": "https://hokstats.gg/items/11210.png",
+    "category": "attack",
+    "effect": "+75物理攻擊 +20%物理吸血 +30%攻擊速度",
+    "price": 2080,
+    "tier": 2
+  },
+  {
+    "id": 1211,
+    "name": "咒術典籍",
+    "image": "https://hokstats.gg/items/1211.png",
+    "category": "magic",
+    "effect": "+35法術攻擊",
+    "price": 275,
+    "tier": 1
+  },
+  {
+    "id": 1134,
+    "name": "宗師之力",
+    "image": "https://hokstats.gg/items/1134.png",
+    "category": "attack",
+    "effect": "+55物理攻擊 +20%暴擊率 +600最大生命 +15%攻擊速度",
+    "price": 2100,
+    "tier": 3
+  },
+  {
+    "id": 1422,
+    "name": "抵抗之靴",
+    "image": "https://hokstats.gg/items/1422.png",
+    "category": "movement",
+    "effect": "+50物理防禦 +100法術防禦",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1132,
+    "name": "泣血之刃",
+    "image": "https://hokstats.gg/items/1132.png",
+    "category": "attack",
+    "effect": "+80物理攻擊 +25%物理吸血 +500 最大生命",
+    "price": 2000,
+    "tier": 3
+  },
+  {
+    "id": 1714,
+    "name": "近衛",
+    "image": "https://hokstats.gg/items/1714.png",
+    "category": "support",
+    "effect": "+500生命值 +5%移速",
+    "price": 850,
+    "tier": 2
+  },
+  {
+    "id": 1754,
+    "name": "近衛·形昭",
+    "image": "https://hokstats.gg/items/1754.png",
+    "category": "support",
+    "effect": "+1200生命值 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1725,
+    "name": "近衛·星泉",
+    "image": "https://hokstats.gg/items/1725.png",
+    "category": "support",
+    "effect": "+1200生命值 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1724,
+    "name": "近衛·救贖",
+    "image": "https://hokstats.gg/items/1724.png",
+    "category": "support",
+    "effect": "+1200生命值 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1728,
+    "name": "金色聖劍",
+    "image": "https://hokstats.gg/items/1728.png",
+    "category": "magic",
+    "effect": "+150法術攻擊 +20%攻擊速度 +7.5%移動速度",
+    "price": 2070,
+    "tier": 2
+  },
+  {
+    "id": 11110,
+    "name": "附魔之羽",
+    "image": "https://hokstats.gg/items/11110.png",
+    "category": "attack",
+    "effect": "+5%移動速度",
+    "price": 300,
+    "tier": 1
+  },
+  {
+    "id": 1350,
+    "name": "侵掠·怒魂",
+    "image": "https://hokstats.gg/items/1350.png",
+    "category": "defense",
+    "effect": "+75物理攻擊 +900最大生命",
+    "price": 3350,
+    "tier": 3
+  },
+  {
+    "id": 1534,
+    "name": "怒龍劍盾",
+    "image": "https://hokstats.gg/items/1534.png",
+    "category": "defense",
+    "effect": "+1100最大生命 +150物理防禦 +150法術防禦",
+    "price": 2040,
+    "tier": 3
+  },
+  {
+    "id": 1425,
+    "name": "急速戰靴",
+    "image": "https://hokstats.gg/items/1425.png",
+    "category": "movement",
+    "effect": "+20%攻速",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1317,
+    "name": "急速鎧甲",
+    "image": "https://hokstats.gg/items/1317.png",
+    "category": "defense",
+    "effect": "+450生命 +7.5%冷卻",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1511,
+    "name": "狩獵寬刃",
+    "image": "https://hokstats.gg/items/1511.png",
+    "category": "jungle",
+    "effect": "被動-狩獵: 普攻/技能命中後，野怪每0.5秒70~140點法術傷害，（遠程英雄傷害減半），持續2秒。受野怪傷害降低25%，獲得來自野怪的經驗提升20%。",
+    "price": 250,
+    "tier": 1
+  },
+  {
+    "id": 1154,
+    "name": "穿雲弓",
+    "image": "https://hokstats.gg/items/1154.png",
+    "category": "attack",
+    "effect": "+12%暴擊率 +15%攻擊速度",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1311,
+    "name": "紅瑪瑙",
+    "image": "https://hokstats.gg/items/1311.png",
+    "category": "defense",
+    "effect": "+300最大生命",
+    "price": 300,
+    "tier": 1
+  },
+  {
+    "id": 1331,
+    "name": "紅蓮斗篷",
+    "image": "https://hokstats.gg/items/1331.png",
+    "category": "defense",
+    "effect": "+240物理防禦 +1350最大生命",
+    "price": 2040,
+    "tier": 3
+  },
+  {
+    "id": 1121,
+    "name": "風暴巨劍",
+    "image": "https://hokstats.gg/items/1121.png",
+    "category": "attack",
+    "effect": "+75物理攻擊",
+    "price": 850,
+    "tier": 2
+  },
+  {
+    "id": 1351,
+    "name": "徐行·凜冬",
+    "image": "https://hokstats.gg/items/1351.png",
+    "category": "defense",
+    "effect": "+150物理防禦 +950最大生命 +7.5%冷卻縮減",
+    "price": 3190,
+    "tier": 3
+  },
+  {
+    "id": 1237,
+    "name": "時之預言",
+    "image": "https://hokstats.gg/items/1237.png",
+    "category": "magic",
+    "effect": "+140法術攻擊 +450最大法力 +900最大生命",
+    "price": 2150,
+    "tier": 3
+  },
+  {
+    "id": 1426,
+    "name": "疾步之靴",
+    "image": "https://hokstats.gg/items/1426.png",
+    "category": "movement",
+    "effect": "+300最大生命",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1244,
+    "name": "破繭之衣",
+    "image": "https://hokstats.gg/items/1244.png",
+    "category": "magic",
+    "effect": "+120 法術攻擊 +900 最大生命",
+    "price": 2120,
+    "tier": 3
+  },
+  {
+    "id": 1125,
+    "name": "破魔刀",
+    "image": "https://hokstats.gg/items/1125.png",
+    "category": "attack",
+    "effect": "+90物理攻擊 +150法術防禦 +700最大生命",
+    "price": 2060,
+    "tier": 2
+  },
+  {
+    "id": 1411,
+    "name": "神速之靴",
+    "image": "https://hokstats.gg/items/1411.png",
+    "category": "movement",
+    "effect": "唯一被動：+30移動速度",
+    "price": 250,
+    "tier": 1
+  },
+  {
+    "id": 1323,
+    "name": "神隱斗篷",
+    "image": "https://hokstats.gg/items/1323.png",
+    "category": "defense",
+    "effect": "+150法術防禦 +450最大生命",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1424,
+    "name": "秘法之靴",
+    "image": "https://hokstats.gg/items/1424.png",
+    "category": "movement",
+    "effect": "+400最大法力",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1217,
+    "name": "秘法殘頁",
+    "image": "https://hokstats.gg/items/1217.png",
+    "category": "magic",
+    "effect": "+8%法術吸血",
+    "price": 300,
+    "tier": 1
+  },
+  {
+    "id": 11311,
+    "name": "純淨蒼穹",
+    "image": "https://hokstats.gg/items/11311.png",
+    "category": "attack",
+    "effect": "+80物理攻擊 +10%冷卻縮減 +150物理防禦",
+    "price": 2140,
+    "tier": 2
+  },
+  {
+    "id": 1345,
+    "name": "荊棘護手",
+    "image": "https://hokstats.gg/items/1345.png",
+    "category": "defense",
+    "effect": "+150物理防禦 +35物理攻擊",
+    "price": 750,
+    "tier": 2
+  },
+  {
+    "id": 1233,
+    "name": "迴響之杖",
+    "image": "https://hokstats.gg/items/1233.png",
+    "category": "magic",
+    "effect": "+220法術攻擊 +7.5%移速",
+    "price": 2100,
+    "tier": 3
+  },
+  {
+    "id": 1523,
+    "name": "追擊刀鋒",
+    "image": "https://hokstats.gg/items/1523.png",
+    "category": "jungle",
+    "effect": "+25物理攻擊",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1135,
+    "name": "閃電匕首",
+    "image": "https://hokstats.gg/items/1135.png",
+    "category": "attack",
+    "effect": "+40物理攻擊 +35%攻擊速度 +7.5%移速",
+    "price": 2040,
+    "tier": 3
+  },
+  {
+    "id": 1138,
+    "name": "強者破軍",
+    "image": "https://hokstats.gg/items/1138.png",
+    "category": "attack",
+    "effect": "+150物理攻擊 +5%冷卻縮減",
+    "price": 2540,
+    "tier": 3
+  },
+  {
+    "id": 1531,
+    "name": "符文大劍",
+    "image": "https://hokstats.gg/items/1531.png",
+    "category": "jungle",
+    "effect": "+130法術攻擊 +10%冷卻縮減 +5%移速",
+    "price": 2160,
+    "tier": 3
+  },
+  {
+    "id": 1533,
+    "name": "貪婪之噬",
+    "image": "https://hokstats.gg/items/1533.png",
+    "category": "jungle",
+    "effect": "+90物理攻擊 +5%移速 +7.5%冷卻",
+    "price": 2160,
+    "tier": 3
+  },
+  {
+    "id": 1141,
+    "name": "逐日之弓",
+    "image": "https://hokstats.gg/items/1141.png",
+    "category": "attack",
+    "effect": "+40物理攻擊 +20%攻擊速度 +15%暴擊 +7.5%移速",
+    "price": 2100,
+    "tier": 3
+  },
+  {
+    "id": 1159,
+    "name": "逐風",
+    "image": "https://hokstats.gg/items/1159.png",
+    "category": "attack",
+    "effect": "+50 物理攻擊 +600最大生命 +30%攻擊速度",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1129,
+    "name": "速擊之槍",
+    "image": "https://hokstats.gg/items/1129.png",
+    "category": "attack",
+    "effect": "+35物理攻擊 +15%攻擊速度",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1324,
+    "name": "雪山圓盾",
+    "image": "https://hokstats.gg/items/1324.png",
+    "category": "defense",
+    "effect": "+7.5%冷卻縮減 +150物理防禦",
+    "price": 750,
+    "tier": 2
+  },
+  {
+    "id": 1232,
+    "name": "博學者之怒",
+    "image": "https://hokstats.gg/items/1232.png",
+    "category": "magic",
+    "effect": "+210法術攻擊",
+    "price": 2140,
+    "tier": 3
+  },
+  {
+    "id": 1128,
+    "name": "寒霜襲侵",
+    "image": "https://hokstats.gg/items/1128.png",
+    "category": "attack",
+    "effect": "+750最大生命 +25%攻擊速度 +70物理攻擊",
+    "price": 2040,
+    "tier": 2
+  },
+  {
+    "id": 1521,
+    "name": "游擊彎刀",
+    "image": "https://hokstats.gg/items/1521.png",
+    "category": "jungle",
+    "effect": "+40法術攻擊",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1133,
+    "name": "無盡戰刃",
+    "image": "https://hokstats.gg/items/1133.png",
+    "category": "attack",
+    "effect": "+120物理攻擊 +20%暴擊率",
+    "price": 2110,
+    "tier": 3
+  },
+  {
+    "id": 1235,
+    "name": "痛苦面具",
+    "image": "https://hokstats.gg/items/1235.png",
+    "category": "magic",
+    "effect": "+100法術攻擊 +7.5%冷卻縮減 +900最大生命",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1231,
+    "name": "虛無法杖",
+    "image": "https://hokstats.gg/items/1231.png",
+    "category": "magic",
+    "effect": "+210法術攻擊 +500最大生命值 +5%冷卻縮減",
+    "price": 2040,
+    "tier": 3
+  },
+  {
+    "id": 1243,
+    "name": "雲靈木",
+    "image": "https://hokstats.gg/items/1243.png",
+    "category": "magic",
+    "effect": "+60法術攻擊 +450最大生命",
+    "price": 840,
+    "tier": 2
+  },
+  {
+    "id": 1113,
+    "name": "搏擊拳套",
+    "image": "https://hokstats.gg/items/1113.png",
+    "category": "attack",
+    "effect": "+8%暴擊率",
+    "price": 300,
+    "tier": 1
+  },
+  {
+    "id": 1137,
+    "name": "暗影戰斧",
+    "image": "https://hokstats.gg/items/1137.png",
+    "category": "attack",
+    "effect": "+80物理攻擊 +10%冷卻縮減 +500最大生命",
+    "price": 2090,
+    "tier": 3
+  },
+  {
+    "id": 1336,
+    "name": "極寒風暴",
+    "image": "https://hokstats.gg/items/1336.png",
+    "category": "defense",
+    "effect": "+20%冷卻縮減 +600最大生命 +240物理防禦",
+    "price": 2040,
+    "tier": 3
+  },
+  {
+    "id": 1711,
+    "name": "極影",
+    "image": "https://hokstats.gg/items/1711.png",
+    "category": "support",
+    "effect": "+500生命值 +5%移速",
+    "price": 850,
+    "tier": 2
+  },
+  {
+    "id": 1737,
+    "name": "極影·形昭",
+    "image": "https://hokstats.gg/items/1737.png",
+    "category": "support",
+    "effect": "+1200生命值 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1723,
+    "name": "極影·奔狼",
+    "image": "https://hokstats.gg/items/1723.png",
+    "category": "support",
+    "effect": "+1200生命值 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1747,
+    "name": "極影·星泉",
+    "image": "https://hokstats.gg/items/1747.png",
+    "category": "support",
+    "effect": "+1200生命值 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1721,
+    "name": "極影·救贖",
+    "image": "https://hokstats.gg/items/1721.png",
+    "category": "support",
+    "effect": "+1200生命值 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
+    "id": 1131,
+    "name": "碎星錘",
+    "image": "https://hokstats.gg/items/1131.png",
+    "category": "attack",
+    "effect": "+90物理攻擊 +700最大生命 +7.5%移動速度",
+    "price": 2080,
+    "tier": 2
+  },
+  {
+    "id": 1214,
+    "name": "聖者法典",
+    "image": "https://hokstats.gg/items/1214.png",
+    "category": "magic",
+    "effect": "+60法術攻擊 +7.5%冷卻縮減",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1226,
+    "name": "聖盃",
+    "image": "https://hokstats.gg/items/1226.png",
+    "category": "magic",
+    "effect": "+150法術攻擊 +15%冷卻縮減 +500生命值",
+    "price": 2020,
+    "tier": 3
+  },
+  {
+    "id": 1124,
+    "name": "隕星",
+    "image": "https://hokstats.gg/items/1124.png",
+    "category": "attack",
+    "effect": "+35物理攻擊 +7.5%冷卻縮減",
+    "price": 760,
+    "tier": 2
+  },
+  {
+    "id": 1116,
+    "name": "雷鳴刃",
+    "image": "https://hokstats.gg/items/1116.png",
+    "category": "attack",
+    "effect": "+35物理攻擊 +12%暴擊率",
+    "price": 820,
+    "tier": 1
+  },
+  {
+    "id": 12211,
+    "name": "夢魘之牙",
+    "image": "https://hokstats.gg/items/12211.png",
+    "category": "magic",
+    "effect": "+220法術攻擊 +7.5%移動速度 +7.5%冷卻縮減",
+    "price": 2040,
+    "tier": 2
+  },
+  {
+    "id": 13211,
+    "name": "瑪瑙護心鏡",
+    "image": "https://hokstats.gg/items/13211.png",
+    "category": "defense",
+    "effect": "+450最大生命 +7.5%移動速度",
+    "price": 800,
+    "tier": 2
+  },
+  {
+    "id": 1136,
+    "name": "影刃",
+    "image": "https://hokstats.gg/items/1136.png",
+    "category": "attack",
+    "effect": "+45物理攻擊 +35%攻擊速度 +20%暴擊率 +7.5%移動速度",
+    "price": 2040,
+    "tier": 3
+  },
+  {
+    "id": 1421,
+    "name": "影忍之足",
+    "image": "https://hokstats.gg/items/1421.png",
+    "category": "movement",
+    "effect": "+50法術防禦 +120物理防禦",
+    "price": 700,
+    "tier": 2
+  },
+  {
+    "id": 1338,
+    "name": "暴烈之甲",
+    "image": "https://hokstats.gg/items/1338.png",
+    "category": "defense",
+    "effect": "+210物理防禦 +1000最大生命 +35物理攻擊",
+    "price": 2050,
+    "tier": 3
+  },
+  {
+    "id": 1238,
+    "name": "賢者天書",
+    "image": "https://hokstats.gg/items/1238.png",
+    "category": "magic",
+    "effect": "+350法術攻擊 +10%冷卻縮減",
+    "price": 2610,
+    "tier": 3
+  },
+  {
+    "id": 1337,
+    "name": "賢者的庇護",
+    "image": "https://hokstats.gg/items/1337.png",
+    "category": "defense",
+    "effect": "+150物理防禦 +150法術防禦 +900最大生命 +5%冷卻縮減",
+    "price": 2280,
+    "tier": 3
+  },
+  {
+    "id": 1239,
+    "name": "輝月",
+    "image": "https://hokstats.gg/items/1239.png",
+    "category": "magic",
+    "effect": "+160法術攻擊 +7.5%冷卻縮減 +12%法術吸血",
+    "price": 2080,
+    "tier": 2
+  },
+  {
+    "id": 1234,
+    "name": "凝冰之息",
+    "image": "https://hokstats.gg/items/1234.png",
+    "category": "magic",
+    "effect": "+180法術攻擊 +7.5%冷卻縮減 +500最大生命",
+    "price": 2100,
+    "tier": 3
+  },
+  {
+    "id": 1240,
+    "name": "噬神之書",
+    "image": "https://hokstats.gg/items/1240.png",
+    "category": "magic",
+    "effect": "+160法術攻擊 +24%法術吸血 +750最大生命",
+    "price": 2060,
+    "tier": 3
+  },
+  {
+    "id": 1701,
+    "name": "學識寶石",
+    "image": "https://hokstats.gg/items/1701.png",
+    "category": "support",
+    "effect": "+5%移速",
+    "price": 300,
+    "tier": 1
+  },
+  {
+    "id": 1227,
+    "name": "熾熱支配",
+    "image": "https://hokstats.gg/items/1227.png",
+    "category": "magic",
+    "effect": "+150法術攻擊 +12%法術吸血 +7.5%移動速度",
+    "price": 2040,
+    "tier": 2
+  },
+  {
+    "id": 1242,
+    "name": "難知·月神",
+    "image": "https://hokstats.gg/items/1242.png",
+    "category": "magic",
+    "effect": "+160法術攻擊 +7.5%冷卻縮減 +12%法術吸血",
+    "price": 3340,
+    "tier": 3
+  },
+  {
+    "id": 1111,
+    "name": "鐵劍",
+    "image": "https://hokstats.gg/items/1111.png",
+    "category": "attack",
+    "effect": "+20物理攻擊",
+    "price": 275,
+    "tier": 1
+  },
+  {
+    "id": 1332,
+    "name": "霸者重裝",
+    "image": "https://hokstats.gg/items/1332.png",
+    "category": "defense",
+    "effect": "+1800最大生命 +180物理防禦 +90法術防禦",
+    "price": 2450,
+    "tier": 3
+  },
+  {
+    "id": 1335,
+    "name": "魔女斗篷",
+    "image": "https://hokstats.gg/items/1335.png",
+    "category": "defense",
+    "effect": "+300法術防禦 +1100最大生命",
+    "price": 2020,
+    "tier": 3
+  },
+  {
+    "id": 1224,
+    "name": "魔道之石",
+    "image": "https://hokstats.gg/items/1224.png",
+    "category": "magic",
+    "effect": "+60法術攻擊 +7.5移動速度",
+    "price": 800,
+    "tier": 2
+  }
+]

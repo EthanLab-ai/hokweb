@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1517,
+    "icon": "https://hokstats.gg/arcana/1517.png",
+    "level": 5,
+    "name": "凶兆",
+    "color": "red",
+    "stats": "法術攻擊+4.2 攻擊速度+0.6%"
+  },
+  {
+    "id": 1520,
+    "icon": "https://hokstats.gg/arcana/1520.png",
+    "level": 5,
+    "name": "紅月",
+    "color": "red",
+    "stats": "攻擊速度+1.6% 暴擊率+0.5%"
+  },
+  {
+    "id": 1505,
+    "icon": "https://hokstats.gg/arcana/1505.png",
+    "level": 5,
+    "name": "紛爭",
+    "color": "red",
+    "stats": "物理攻擊+2.5 物理吸血+0.5%"
+  },
+  {
+    "id": 1512,
+    "icon": "https://hokstats.gg/arcana/1512.png",
+    "level": 5,
+    "name": "宿命",
+    "color": "red",
+    "stats": "攻擊速度+1% 最大生命+33.7 物理防禦+2.3"
+  },
+  {
+    "id": 1504,
+    "icon": "https://hokstats.gg/arcana/1504.png",
+    "level": 5,
+    "name": "異變",
+    "color": "red",
+    "stats": "物理攻擊+2 物理穿透+3.6"
+  },
+  {
+    "id": 1510,
+    "icon": "https://hokstats.gg/arcana/1510.png",
+    "level": 5,
+    "name": "無雙",
+    "color": "red",
+    "stats": "暴擊率+0.7% 暴擊效果+3.6%"
+  },
+  {
+    "id": 1503,
+    "icon": "https://hokstats.gg/arcana/1503.png",
+    "level": 5,
+    "name": "傳承",
+    "color": "red",
+    "stats": "物理攻擊+3.2"
+  },
+  {
+    "id": 1501,
+    "icon": "https://hokstats.gg/arcana/1501.png",
+    "level": 5,
+    "name": "聖人",
+    "color": "red",
+    "stats": "法術攻擊+5.3"
+  },
+  {
+    "id": 1514,
+    "icon": "https://hokstats.gg/arcana/1514.png",
+    "level": 5,
+    "name": "夢魘",
+    "color": "red",
+    "stats": "法術攻擊+4.2 法術穿透+2.4"
+  },
+  {
+    "id": 1519,
+    "icon": "https://hokstats.gg/arcana/1519.png",
+    "level": 5,
+    "name": "禍源",
+    "color": "red",
+    "stats": "暴擊率+1.6%"
+  },
+  {
+    "id": 2501,
+    "icon": "https://hokstats.gg/arcana/2501.png",
+    "level": 5,
+    "name": "長生",
+    "color": "green",
+    "stats": "最大生命+75"
+  },
+  {
+    "id": 2520,
+    "icon": "https://hokstats.gg/arcana/2520.png",
+    "level": 5,
+    "name": "狩獵",
+    "color": "green",
+    "stats": "攻擊速度+1% 移動速度+1%"
+  },
+  {
+    "id": 2510,
+    "icon": "https://hokstats.gg/arcana/2510.png",
+    "level": 5,
+    "name": "冥想",
+    "color": "green",
+    "stats": "最大生命+60 每5秒回血+4.5"
+  },
+  {
+    "id": 2503,
+    "icon": "https://hokstats.gg/arcana/2503.png",
+    "level": 5,
+    "name": "貪婪",
+    "color": "green",
+    "stats": "法術吸血+1.6%"
+  },
+  {
+    "id": 2504,
+    "icon": "https://hokstats.gg/arcana/2504.png",
+    "level": 5,
+    "name": "奪萃",
+    "color": "green",
+    "stats": "物理吸血+1.6%"
+  },
+  {
+    "id": 2515,
+    "icon": "https://hokstats.gg/arcana/2515.png",
+    "level": 5,
+    "name": "調和",
+    "color": "green",
+    "stats": "最大生命+45 每5秒回血+5.2 移動速度+0.4%"
+  },
+  {
+    "id": 2512,
+    "icon": "https://hokstats.gg/arcana/2512.png",
+    "level": 5,
+    "name": "輪迴",
+    "color": "green",
+    "stats": "法術攻擊+2.4 法術吸血+1%"
+  },
+  {
+    "id": 2511,
+    "icon": "https://hokstats.gg/arcana/2511.png",
+    "level": 5,
+    "name": "繁榮",
+    "color": "green",
+    "stats": "物理吸血+1% 法術防禦+4.1"
+  },
+  {
+    "id": 2517,
+    "icon": "https://hokstats.gg/arcana/2517.png",
+    "level": 5,
+    "name": "隱匿",
+    "color": "green",
+    "stats": "物理攻擊+1.6 移動速度+1%"
+  },
+  {
+    "id": 2506,
+    "icon": "https://hokstats.gg/arcana/2506.png",
+    "level": 5,
+    "name": "獸痕",
+    "color": "green",
+    "stats": "暴擊率+0.5% 最大生命+60"
+  },
+  {
+    "id": 3515,
+    "icon": "https://hokstats.gg/arcana/3515.png",
+    "level": 5,
+    "name": "心眼",
+    "color": "blue",
+    "stats": "攻擊速度+0.6% 法術穿透+6.4"
+  },
+  {
+    "id": 3518,
+    "icon": "https://hokstats.gg/arcana/3518.png",
+    "level": 5,
+    "name": "回聲",
+    "color": "blue",
+    "stats": "物理防禦+2.7 法術防禦+2.7 冷卻縮減+0.6%"
+  },
+  {
+    "id": 3503,
+    "icon": "https://hokstats.gg/arcana/3503.png",
+    "level": 5,
+    "name": "均衡",
+    "color": "blue",
+    "stats": "物理防禦+5 法術防禦+5"
+  },
+  {
+    "id": 3509,
+    "icon": "https://hokstats.gg/arcana/3509.png",
+    "level": 5,
+    "name": "虛空",
+    "color": "blue",
+    "stats": "最大生命+37.5 冷卻縮減+0.6%"
+  },
+  {
+    "id": 3516,
+    "icon": "https://hokstats.gg/arcana/3516.png",
+    "level": 5,
+    "name": "憐憫",
+    "color": "blue",
+    "stats": "冷卻縮減+1%"
+  },
+  {
+    "id": 3511,
+    "icon": "https://hokstats.gg/arcana/3511.png",
+    "level": 5,
+    "name": "獻祭",
+    "color": "blue",
+    "stats": "法術攻擊+2.4 冷卻縮減+0.7%"
+  },
+  {
+    "id": 3514,
+    "icon": "https://hokstats.gg/arcana/3514.png",
+    "level": 5,
+    "name": "鷹眼",
+    "color": "blue",
+    "stats": "物理攻擊+0.9 物理穿透+6.4"
+  }
+]
