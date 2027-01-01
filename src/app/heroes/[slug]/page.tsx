@@ -5,6 +5,7 @@ import { getHero, laneLabel, ROLE_ZH } from "@/lib/data";
 import { getCounters } from "@/lib/counters-store";
 import { dateLabel, rate } from "@/lib/format";
 import TierBadge from "@/components/TierBadge";
+import SkillList from "@/components/SkillList";
 import { CounterChipGrid, CounterFocus } from "@/components/CounterView";
 
 // 克制關係可從後台即時編輯，因此此頁改為每次請求即時渲染。
@@ -84,43 +85,7 @@ export default function HeroDetailPage({ params }: { params: { slug: string } })
       {hero.skills.length ? (
         <section className="space-y-3">
           <h2 className="font-display text-xl text-slate-100">技能</h2>
-          <div className="space-y-3">
-            {hero.skills.map((s) => (
-              <div key={s.id} className="ui-card flex gap-3 p-3">
-                <img
-                  src={s.icon}
-                  alt={s.name}
-                  width={48}
-                  height={48}
-                  loading="lazy"
-                  className="h-12 w-12 shrink-0 rounded-md border border-ink-700/60 bg-ink-850 object-cover"
-                />
-                <div className="min-w-0 flex-1">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="font-medium text-slate-100">{s.name}</span>
-                    {s.passive && <span className="ui-chip">被動</span>}
-                    {s.ult && <span className="ui-chip">大招</span>}
-                    {s.cd != null && s.cd > 0 && (
-                      <span className="text-xs text-slate-500">冷卻 {s.cd}s</span>
-                    )}
-                    {s.cost != null && s.cost > 0 && (
-                      <span className="text-xs text-slate-500">消耗 {s.cost}</span>
-                    )}
-                  </div>
-                  <p className="mt-1 text-xs leading-relaxed text-slate-400">{s.desc}</p>
-                  {s.tags.length ? (
-                    <div className="mt-2 flex flex-wrap gap-1">
-                      {s.tags.map((t) => (
-                        <span key={t} className="ui-chip">
-                          {t}
-                        </span>
-                      ))}
-                    </div>
-                  ) : null}
-                </div>
-              </div>
-            ))}
-          </div>
+          <SkillList skills={hero.skills} />
         </section>
       ) : null}
 

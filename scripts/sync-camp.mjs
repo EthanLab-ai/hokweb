@@ -26,6 +26,7 @@ function normalizeSkills(detail) {
     name: s.skillName,
     icon: s.skillIcon,
     desc: text(s.skillDesc),
+    video: s.skillVideo ?? s.defaultSkillVideo ?? null,
     // Camp 的 skillCd 是毫秒，換算成秒（保留一位小數）。
     cd: s.skillCd != null ? Math.round(s.skillCd / 100) / 10 : null,
     cost: s.skillCostList?.skillCost ?? null,

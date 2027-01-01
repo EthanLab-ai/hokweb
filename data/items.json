@@ -342,6 +342,15 @@
     "tier": 3
   },
   {
+    "id": 1753,
+    "name": "近衛·奔狼",
+    "image": "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1753.jpg",
+    "category": "support",
+    "effect": "+1200生命值 +7.5%移速",
+    "price": 2080,
+    "tier": 3
+  },
+  {
     "id": 1728,
     "name": "金色聖劍",
     "image": "https://hokstats.gg/items/1728.png",

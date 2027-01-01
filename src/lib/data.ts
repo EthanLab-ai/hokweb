@@ -32,6 +32,7 @@ export type Skill = {
   name: string;
   icon: string;
   desc: string;
+  video: string | null;
   cd: number | null;
   cost: number | null;
   passive: boolean;

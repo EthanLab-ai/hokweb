@@ -93,6 +93,20 @@ async function fetchZhItems() {
 
 // ---------- items ----------
 
+// hokstats.gg is missing a few items (no page / absent from its list); keep
+// filling them in from the official catalog so a re-sync doesn't drop them.
+const SUPPLEMENT_ITEMS = [
+  {
+    id: 1753,
+    name: "近衛·奔狼",
+    image: "https://game.gtimg.cn/images/yxzj/img201606/itemimg/1753.jpg",
+    category: "support",
+    effect: "+1200生命值 +7.5%移速",
+    price: 2080,
+    tier: 3,
+  },
+];
+
 function parseItem(id, html, zh) {
   const blocks = ldBlocks(html);
   const thing = blocks.find((b) => b["@type"] === "Thing");
@@ -129,6 +143,8 @@ async function syncItems() {
   const items = (
     await mapPool(ids, CONCURRENCY, async (id) => parseItem(id, await getHtml(`/items/${id}/`), zh))
   ).filter(Boolean);
+  const have = new Set(items.map((i) => i.id));
+  for (const extra of SUPPLEMENT_ITEMS) if (!have.has(extra.id)) items.push(extra);
   items.sort((a, b) => a.name.localeCompare(b.name, "zh-Hant"));
   writeJson(join(DATA_DIR, "items.json"), items);
   return items.length;
